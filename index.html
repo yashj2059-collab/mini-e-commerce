@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Doura Caps</title>
+<meta name="claude:search" content="Doura is a cap store landing page and shop. A glitchy loader leads to a giant serif wordmark over a row of 3D caps that rise in a springy wave under the cursor. Below are filterable products (snapback, dad hat, trucker, bucket, beanie) and a cart drawer. Warm mocha, amber and champagne palette.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="three.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="t" data-t="Doura">Doura</div><div id="pct">0</div></div>
+
+<nav><span class="logo">Doura</span>
+<ul><li><a href="#shop">Shop</a></li><li><a href="#shop">Snapbacks</a></li><li><a href="#shop">Bucket</a></li><li><a href="#shop">Journal</a></li></ul>
+<button class="cartbtn" id="cartbtn">Bag (<span id="cnt">0</span>)</button></nav>
+
+<header class="hero">
+<div class="word" id="word">Doura</div>
+<div class="tag" id="tag">Caps for a calmer, brighter you</div>
+<canvas id="gl"></canvas>
+<div class="hint"><span>Move your cursor across the row</span><span>Scroll ↓</span></div>
+</header>
+
+<div class="marq"><div id="mq"></div></div>
+
+<section class="shop" id="shop">
+<h2>The <em>Golden</em> Collection</h2>
+<div class="perks"><span>Free shipping on prepaid orders</span><span>Unisex · adjustable 53.5–59.5 cm</span><span>New designs every week</span></div>
+<div class="bar"><div class="filters" id="filters"></div><select id="sort"><option>Featured</option><option>Price: Low to High</option><option>Price: High to Low</option></select></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<footer><div class="big">Doura</div><p>Hand-finished caps · Free shipping over ₹2,999 · Made to be worn in</p></footer>
+
+<aside id="drawer"><h3>Your bag <span id="close">✕</span></h3><div id="lines"></div><div class="total"><span>Total</span><span id="tot">₹0</span></div><button class="pay">Checkout</button></aside>
+
+<script src="script.js"></script>
+</body>
+</html>
